@@ -2,5 +2,6 @@
 
 
 
-ALL CODE BELONGS TO SAM3360 and he owns this repo and all code 
-
+~ALL CODE BELONGS TO SAM3360 and he owns this repo and all code~
+dont need that gng 
+its alr
